@@ -1,7 +1,5 @@
 {
- "game": "control",
- "note": "Terms and names only (no sentences), learned from the official/human Arabic localization of this series.",
- "pairs_learned_from": 13557,
+ "pairs": 13557,
  "terms": {
   "Reset Abilities": "إعادة تعيين القدرات",
   "Evade": "تجنب",
@@ -641,6 +639,7 @@
   "I should be going.": "عليّ الذهاب",
   "Astral Plane": "البُعد النجمي",
   "Typed UAV Load": "حمولة UAV المكتوبة",
+  "VRAM Minspec Not Met": "لم يتم الوفاء بالحد الأدنى لذاكرة الوصول العشوائي الافتراضية",
   "Hardy": "هاردي",
   "Hidden Location Discovered": "الأماكن المخفية المكتشفة",
   "Horowitz": "هورويتز",
@@ -2065,6 +2064,14 @@
   "'سوف' in 13 and 'قام بـ' in 24 lines per 10k (avoid if low)",
   "question mark: ؟",
   "tanween on alif: حسنًا (on the letter before alif)",
-  "length ar/en median: {'ui': 0.96, 'text': 0.88}"
- ]
+  "length ar/en median: {'ui': 0.96, 'text': 0.88}",
+  "example: Keep an eye on yourself, Director. => عليك بمراقبة هذه الأشياء أيتها المديرة.",
+  "example: Do you have a spare diamond? => هل لديك ماس احتياطي؟",
+  "example: [0.10-2.90]I saw Trench and Darling arguing a couple weeks ago.[3.11-4.47]Trench was furious.[4.83-5.90]You do => لقد رأيت ترينش ودارلينج يتشاجران منذ عدة أسابيع.وكان ترينش غاضبًا بشدة.ألا تعتقد أن دارلينج...",
+  "example: What’s your read on all this? => ما رؤيتك لكل هذا؟",
+  "example: What do you know about this Arish guy? => ماذا تعلم بشأن أريش هذا؟",
+  "example: [0.12-2.49]Zacahriah Trench was a national hero.[2.85-5.50]Keep your conspiracy nonsense to yourself. => لقد كان زكريا ترينش بطلاً قوميًا.احتفظ بنظرية المؤامرة تلك لنفسك."
+ ],
+ "game": "control",
+ "note": "Learned from the official/human Arabic localization of this game."
 }

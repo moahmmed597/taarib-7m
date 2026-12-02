@@ -684,7 +684,7 @@ def main():
     ap_.add_argument("--out", required=True)
     s = sp.add_parser("style-ref", help="learn names/terms/style from human en/ar pairs")
     s.add_argument("pairs", nargs="*")
-    s.add_argument("--pack", help="use a saved franchise pack from data/franchises/ (control, witcher3, eldenring)")
+    s.add_argument("--pack", help="use a saved franchise pack from data/franchises/ (celeste, control, eldenring, fortnite, lol, minecraft, valorant, witcher3)")
     s.add_argument("--work", required=True)
     s.add_argument("--src-field", default="en")
     s.add_argument("--tgt-field", default="ar")

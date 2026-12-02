@@ -1,7 +1,5 @@
 {
- "game": "eldenring",
- "note": "Terms and names only (no sentences), learned from the official/human Arabic localization of this series.",
- "pairs_learned_from": 42943,
+ "pairs": 42943,
  "terms": {
   "Tarnished's Furled Finger": "إصبع المنطفئ المنكفئ",
   "Duelist's Furled Finger": "إصبع المنازل المنكفئ",
@@ -8077,6 +8075,14 @@
   "'سوف' in 0 and 'قام بـ' in 3 lines per 10k (avoid if low)",
   "question mark: ؟",
   "tanween on alif: حسنًا (on the letter before alif)",
-  "length ar/en median: {'ui': 0.9, 'text': 0.85}"
- ]
+  "length ar/en median: {'ui': 0.9, 'text': 0.85}",
+  "example: A headdress made from wildflowers.\nWearing this might make you less easy to spot. => ملبوس رأس صنع من الأزهار البرية.\nلباسه قد يقلل سهولة ملاحظتك.",
+  "example: Skill: Braggart's Roar\n\nDeclare your presence with a boastful roar.\nRaises attack power, defense, and stamina  => مهارة: هدير المتبجح الغطريف\n\nهدير المتبجح الغطريف: صرح عن تواجدك بزمجرة متباهية.\nترفع من قوة الهجوم والدفاع وك",
+  "example: A fitting sacrifice you shall be, for the Serpent King. => ستكون قربانا ملائما، للثعبان الملك.",
+  "example: Don't worry, I've got big plans for you. After you snuff it... => لا تجزع بالك بالتفكير، أضمر لك خططا كبيرة. بعد أن تَنْفق وتأكل التراب...",
+  "example: This light once shone in the eyes of your Tarnished brethren. => في وقت مضى كان هذا النور يبرق في عيون اخوانك المنطفئين.",
+  "example: then the Elden Ring beckons you. => فطوق الأقدمين يستقدمك ويناديك."
+ ],
+ "game": "eldenring",
+ "note": "Learned from the official/human Arabic localization of this game."
 }

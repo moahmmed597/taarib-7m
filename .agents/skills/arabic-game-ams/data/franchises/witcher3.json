@@ -1,7 +1,5 @@
 {
- "game": "witcher3",
- "note": "Terms and names only (no sentences), learned from the official/human Arabic localization of this series.",
- "pairs_learned_from": 96307,
+ "pairs": 96307,
  "terms": {
   "Hanged Man's Venom": "سم الرجل المشنوق",
   "Grapeshot": "قنبلة (جريبشوت)",
@@ -3822,6 +3820,7 @@
   "Horse Stamina Bar": "عرض مستوى قوة تحمل للحصان",
   "Additional Equipment": "عرض المعدات الإضافية",
   "Update Section": "عرض قسم التحديث",
+  "NPC Chatter": "عرض المحادثات بين الشخصيات التي لا يتحكم فيها اللاعب",
   "Breath Remaining Bar": "عرض شريط معدل التنفس المتبقي",
   "Info Messages": "عرض رسائل المعلومات",
   "Rotate Minimap": "تدوير الخريطة المصغّرة",
@@ -7862,6 +7861,14 @@
   "'سوف' in 44 and 'قام بـ' in 19 lines per 10k (avoid if low)",
   "question mark: ؟",
   "tanween on alif: حسنًا (on the letter before alif)",
-  "length ar/en median: {'ui': 0.96, 'text': 0.87}"
- ]
+  "length ar/en median: {'ui': 0.96, 'text': 0.87}",
+  "example: You must be signed into XBOX Live to access the leaderboard(s). => لا بد من تسجيل الدخول في XBOX Live للوصول إلى لوحات الصدارة.",
+  "example: This place could use a sweepin'. You even got a broom? => يمكن أن يستخدم هذا المكان مكنسة. هل لديك مقشة حتى؟",
+  "example: Why am I not surprised? Oh, Geralt, Geralt - what is that you're wearing? => أنا لست مندهشة! (جيرالت)، (جيرالت) - ما هذا الذي ترتديه؟",
+  "example: Them supper knives're good for pickin' your teeth, sure. An axe - there's a weapon. => تلك السكاكين جيدة لتنظيف أسنانك، بالتأكيد. الفأس - هذا سلاح.",
+  "example: Maybe not. And maybe you'll just stay forever. => ربما لا. وربما قد تبقى إلى الأبد.",
+  "example: Stay outta trouble, or you'll answer to me. => ابتعد عن المشاكل، أو سوف تجيب عليّ."
+ ],
+ "game": "witcher3",
+ "note": "Learned from the official/human Arabic localization of this game."
 }
