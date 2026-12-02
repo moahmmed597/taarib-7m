@@ -29,7 +29,7 @@
 | **مهارة الترجمة** | [`.agents/skills/arabic-game-ams`](.agents/skills/arabic-game-ams/SKILL.md) | AMS للألعاب: ترجمة بدفعات مع فحص الرموز والطول والجنس والمصطلحات، متعلّمة من تعريبات رسمية وبشرية (مستودعها المستقل: [arabic-game-ams](https://github.com/moahmmed597/arabic-game-ams)) |
 | **8 مهارات أخرى** | [`.agents/skills/`](.agents/skills/) | هندسة التعريب واكتشاف المحرك، الترجمة، التدقيق، فحص الجودة والعرض، تعريب الصور، توثيق الخبرة، الصيانة، توزيع العمل على الوكلاء |
 | **4 وكلاء** | [`.agents/roles/`](.agents/roles/) | `translator` يترجم، `proofreader` يدقق (لا يدقق ما ترجمه)، `researcher` يبحث (قراءة فقط)، `image-localizer` يعرّب الصور |
-| **خبرة المحركات** | [`engines/`](engines/) | 27 ملفاً: Unity وUnreal وGodot وRen'Py وRPG Maker وGameMaker وNorthlight وSource وParadox وغيرها، ومعها دروس الألعاب التي عُرّبت |
+| **خبرة المحركات** | [`engines/`](engines/) | 25 محركاً: Unity وUnreal وGodot وRen'Py وRPG Maker وGameMaker وNorthlight وSource وParadox وغيرها، ومعها دروس الألعاب التي عُرّبت |
 | **سكربتات المنظومة** | [`scripts/`](scripts/) | `loc.py` يدير المراحل والبوابات والوحدات، `safe_backup.py` النسخ الاحتياطي ببصمات SHA-256، `build_installer.py` أداة التثبيت، وغيرها ([القائمة](references/scripts.md)) |
 | **أداة التثبيت** | [`installer/`](installer/) | تبني `.exe` بهوية اللعبة: اختيار الخط مع معاينة، تثبيت وإزالة تعيد الأصل 100%، حماية من تحديثات اللعبة |
 | **أدوات الألعاب** | [`work/tools/`](work/tools/) | أدوات كتبتها أثناء تعريب Alan Wake وSlay the Spire وFrostpunk 2 (LocRes، دمج الخطوط العربية، تكبير الحروف العربية وحدها...) وأدوات استخراج مدوّنات التعلّم |
@@ -76,6 +76,58 @@
 
 ---
 
+## الأداة بالتفصيل
+
+### المحركات: 25 محركاً بخبرتها
+لكل محرك ملف في [`engines/`](engines/) يشرح أين نصوصه، وكيف تُستخرج وتُعاد، وكيف يعرض العربي، والأدوات المجرّبة،
+والأخطاء التي وقعت فيها ألعاب سابقة. الوكيل يكتشف محرك اللعبة ويقرأ ملفه وحده.
+
+| النوع | المحركات |
+|---|---|
+| المحركات الكبرى | Unity، Unreal Engine (4 و5)، Godot، GameMaker، Source (Valve) |
+| ألعاب القصة والروايات المرئية | Ren'Py، RPG Maker، Telltale، Danganronpa |
+| محركات خاصة باستوديوهات | Northlight (Remedy: Alan Wake وControl)، Paradox Clausewitz، Mount & Blade II: Bannerlord، Age of Empires II، RimWorld، Stardew Valley، MonoGame/XNA، Grime، SCUMM/ScummVM، Dinky |
+| الأجهزة والمنصات | PS1، PS2، PS3، Nintendo، أندرويد (APK) |
+| غير المعروف | محرك خاص (proprietary): طريقة الاستكشاف الآمن لأي محرك لا ملف له |
+
+لعبة على محرك جديد؟ تُضاف خبرتها في ملف جديد من [`ENGINE_PROFILE_TEMPLATE.md`](engines/ENGINE_PROFILE_TEMPLATE.md)، فتستفيد منها اللعبة التالية.
+
+### المهارات التسع
+| المهارة | عملها |
+|---|---|
+| `arabic-game-ams` | **الترجمة** بأسلوب متعلّم من تعريبات رسمية وبشرية، مع فحص الرموز والطول والتذكير والتأنيث والمصطلحات، ووضع دقيق واختبار أعمى |
+| `arabic-game-translation` | قواعد الترجمة العامة: المصطلحات وصوت كل شخصية |
+| `arabic-proofreading` | التدقيق اللغوي المستقل لكل دفعة قبل دمجها |
+| `game-localization-engineering` | **المهندس:** اكتشاف المحرك، استخراج النصوص، كتابة المحوّلات، إعادة البناء، البحث في المودات، التثبيت |
+| `game-localization-qa` | فحص العرض: اتجاه النص، اتصال الحروف، المربعات، الخطوط، لقطات الشاشة |
+| `game-image-localization` | تعريب النصوص المرسومة داخل الصور والخامات |
+| `localization-knowledge-capture` | حفظ الخبرة في ملفات المحركات لتبقى بعد انتهاء اللعبة |
+| `localization-project-maintenance` | تحديث التعريب حين تتحدث اللعبة، وإعادة فتح المراحل، والإصدار |
+| `localization-subagent-orchestration` | توزيع الدفعات على أكثر من وكيل بالتوازي ودمج نتائجهم |
+
+### الوكلاء الأربعة
+| الوكيل | عمله | قيده |
+|---|---|---|
+| `translator` | يترجم دفعة واحدة | لا يدقق عمله |
+| `proofreader` | يدقق دفعة غيره ويصلح الواضح ويسجل الباقي | لا يدقق ما ترجمه |
+| `researcher` | يبحث في المحرك والأدوات والمودات ونسخة اللعبة | قراءة فقط، لا يعدّل شيئاً |
+| `image-localizer` | يعرّب الصور: يصنف النص، يبني البديل، يراجعه بالعين | لا يعتمد صورة من الأرقام وحدها |
+
+### الأدوات التي كُتبت أثناء التعريب ([`work/tools/`](work/tools/))
+| الأداة | اللعبة | ما تفعله |
+|---|---|---|
+| `locres_io` | Unreal (Frostpunk 2) | قراءة وكتابة ملفات نصوص Unreal بايتاً ببايت |
+| `fp2_build_pak` و`fp2_install` و`fp2_autocheck` و`fp2_move_slot` | Frostpunk 2 | بناء حزمة بأولوية أعلى، التثبيت والإزالة، الفحص الآلي للترجمة |
+| `merge_arabic_font` | أي لعبة | دمج الحروف العربية (مع أشكال Presentation Forms) في خط اللعبة |
+| `scale_arabic_glyphs` | أي لعبة | تكبير الحروف العربية وحدها دون لمس اللاتينية |
+| `northlight_font_variant` و`aw12_rebuild_st` و`awr_rebuild_st` و`awr_patch_st` | Alan Wake | أحجام الخط، وإعادة بناء جدول النصوص بلفّ الأسطر بعرض الحروف الفعلي |
+| `sts_text` و`sts_prepare` و`sts_build` و`sts_verify` و`sts_check_tr` و`sts_tokscan` و`sts_layout` | Slay the Spire | النص المعكوس المسبق، رموز الألوان، البناء والتحقق |
+| `w3strings_dump` و`er_msg_dump` و`celeste_pairs` و`northlight_pairs` و`json_align` | ويتشر 3، Elden Ring، Celeste، Control | استخراج «إنجليزي ← عربي» من نسختك لتتعلم منه مهارة الترجمة |
+| `corpus_profile` | أي تعريب | قياس الأسلوب: الطول، الركاكة، التشكيل، ثبات المصطلحات |
+
+وسكربتات المنظومة الأساسية في [`scripts/`](scripts/) (منها `loc.py` و`safe_backup.py` و`build_installer.py`)،
+وشرح كل واحد في [`references/scripts.md`](references/scripts.md).
+
 ## ألعاب عُرّبت بهذه المنظومة
 | اللعبة | المحرك | أهم الدروس (في `engines/` و`work/tools/`) |
 |---|---|---|
@@ -93,9 +145,32 @@
 - التعريبات الجاهزة من الفرق الأخرى للعب الشخصي، ولا تُعاد نشرها دون إذن أصحابها.
 - غير تابع لأي ناشر ألعاب أو لـ Anthropic أو OpenAI أو Google.
 
-## شكر
-- [abdallah28r/taarib](https://github.com/abdallah28r/taarib): القالب الأساسي.
-- [9jfcc/ams-localization](https://github.com/9jfcc/ams-localization): فكرة AMS.
-- فريق **الحلم المتجدد** ومعرّبو Control وThe Witcher 3: تعلّمت مهارة الترجمة من عملهم.
+## الشكر والمساهمون
+هذه المنظومة لم يبنها شخص واحد. جمعتها من عمل مطورين ومعرّبين وفرق كثيرة، واستعنت بأفكارهم وأدواتهم وخبرتهم:
+
+**المنظومة والأفكار**
+- **abdallah28r**: صاحب قالب [Taarib](https://github.com/abdallah28r/taarib)، الأساس الذي بُنيت عليه المنظومة كلها
+  (المراحل والبوابات والمهارات والوكلاء وخبرة المحركات).
+- **9znki** ([9jfcc/ams-localization](https://github.com/9jfcc/ams-localization)): فكرة AMS لترجمة الأفلام والمسلسلات
+  والأنمي، ومنها الوضع الدقيق ومقارنة الترجمة بالترجمة البشرية.
+- **axxx503** و**V7dt1**: البرومبت الهندسي (الإصداران v2.0 وV3) الذي صار الركن الرابع من الدستور:
+  المراحل السبع، واختبار الدخان المبكر، والتوقف بعد طريقتين، وعينة المراجعة قبل الترجمة الكاملة.
+
+**المعرّبون الذين تعلّمت منهم مهارة الترجمة**
+- فريق **الحلم المتجدد** (etrdream.com): تعريب Elden Ring وCeleste.
+- فريق تعريب **Control** الرسمي (Remedy)، وفريق تعريب **The Witcher 3** الرسمي.
+- **Riot Games** (League of Legends)، ومترجمو **Minecraft** في مجتمع Crowdin.
+
+**مواقع التعريبات العربية** (المصادر الستة في الدستور)
+معرّب، وتعريبات هشام، ومكتبة أسمر، وأهل النجوم، وفريق الأصل، ومدونة تعريب.
+
+**أدوات مفتوحة المصدر تستعملها المنظومة**
+- [fontTools](https://github.com/fonttools/fonttools): دمج الحروف العربية في خطوط الألعاب وتكبيرها.
+- [repak](https://github.com/trumank/repak): حزم Unreal (pak).
+- [Inno Setup](https://jrsoftware.org/isinfo.php): تغليف أداة التثبيت.
+- [Pillow](https://github.com/python-pillow/Pillow) و[PyYAML](https://github.com/yaml/pyyaml).
+- **مجتمعات تعديل الألعاب** (Modding) التي وثّقت صيغ ملفات المحركات، ومنها استُفيدت ملفات `engines/`.
+
+**الذكاء الاصطناعي:** بُنيت الإضافات وكُتبت الأدوات بمساعدة Claude Code (Anthropic).
 
 الرخصة: [MIT](LICENSE) (القالب لـ abdallah28r، والإضافات لـ 7M).
