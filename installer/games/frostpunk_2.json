@@ -1,0 +1,65 @@
+{
+  "game_name": "Frostpunk 2",
+  "title": "تعريب Frostpunk 2 — تعريبات 7M",
+  "slug": "frostpunk_2",
+  "version": "2026.11.13d",
+  "marker": "Frostpunk2.exe",
+  "steam_folder": "Frostpunk2",
+  "steam_appid": 1601580,
+  "epic_folder": "",
+  "fallback_dir": "D:\\SteamLibrary\\steamapps\\common\\Frostpunk2",
+  "output_dir": "C:\\Users\\<you>\\OneDrive\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Frostpunk 2",
+  "mirror_dir": "C:\\Users\\<you>\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Frostpunk 2",
+  "output_name": "تعريب_Frostpunk 2_7M",
+  "notes": [
+    "اترك لغة اللعبة في Steam على الإنجليزية (English)، وستظهر القوائم والنصوص والترجمة بالعربية.",
+    "التعريب ملف إضافي (zz_Taarib_Arabic_P.pak) لا يستبدل أي ملف أصلي في اللعبة.",
+    "أربعة خيارات للخط: الأول والثاني IBM Plex Sans Arabic بحجمين (112% و125%)، والثالث Noto Kufi Arabic والرابع Noto Naskh Arabic بشكلين مختلفين. مثال الخط يظهر أعلى يسار النافذة. كلها خطوط OFL."
+  ],
+  "variants": [
+    {
+      "payload": [
+        {
+          "file": "../../build/font_variants/fp2/font2/zz_Taarib_Arabic_P.pak",
+          "to": "Frostpunk2/Content/Paks/zz_Taarib_Arabic_P.pak"
+        }
+      ],
+      "scale": 1.12
+    },
+    {
+      "payload": [
+        {
+          "file": "../../build/font_variants/fp2/font4/zz_Taarib_Arabic_P.pak",
+          "to": "Frostpunk2/Content/Paks/zz_Taarib_Arabic_P.pak"
+        }
+      ],
+      "scale": 1.25
+    },
+    {
+      "payload": [
+        {
+          "file": "../../build/font_variants/fp2/kufi/zz_Taarib_Arabic_P.pak",
+          "to": "Frostpunk2/Content/Paks/zz_Taarib_Arabic_P.pak"
+        }
+      ],
+      "scale": 1.044,
+      "label": "Noto Kufi Arabic",
+      "caption": "خط مختلف الشكل",
+      "sample_font": "../../build/fonts_dl/sample_fp2_kufi.ufont"
+    },
+    {
+      "payload": [
+        {
+          "file": "../../build/font_variants/fp2/naskh/zz_Taarib_Arabic_P.pak",
+          "to": "Frostpunk2/Content/Paks/zz_Taarib_Arabic_P.pak"
+        }
+      ],
+      "scale": 1.206,
+      "label": "Noto Naskh Arabic",
+      "caption": "خط مختلف الشكل",
+      "sample_font": "../../build/fonts_dl/sample_fp2_naskh.ufont"
+    }
+  ],
+  "sample_font": "../../build/font_variants/fp2/x1/Frostpunk2/Content/UI/Assets/Fonts/Barlow/Barlow-Regular.ufont",
+  "sample_text": "المدينة تحتاج إلى الفحم قبل العاصفة."
+}

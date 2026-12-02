@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "scripts": [
+    {
+      "name": "locres_io",
+      "path": "work/tools/locres_io.py",
+      "purpose": "LocRes v3 reader and writer with exact byte-for-byte roundtrip",
+      "usage": "python work/tools/locres_io.py --help",
+      "tested": "Roundtrip verified byte-for-byte on Game.locres",
+      "reusable": true
+    },
+    {
+      "name": "merge_arabic_font",
+      "path": "work/tools/merge_arabic_font.py",
+      "purpose": "Merge Arabic glyphs into game TTF/OTF fonts",
+      "usage": "python work/tools/merge_arabic_font.py --help",
+      "tested": "Verified on 70 Barlow and CrimsonPro fonts in Frostpunk 2",
+      "reusable": true
+    },
+    {
+      "name": "fp2_install",
+      "path": "work/tools/fp2_install.py",
+      "purpose": "Install or uninstall Frostpunk 2 Arabic patch pak without touching game files or placing backups inside game dir",
+      "usage": "python work/tools/fp2_install.py status --game D:\\SteamLibrary\\steamapps\\common\\Frostpunk2",
+      "tested": "Tested status and install checks without modifying originals",
+      "reusable": false
+    },
+    {
+      "name": "fp2_autocheck",
+      "path": "work/tools/fp2_autocheck.py",
+      "purpose": "Read-only mechanical screen of Frostpunk 2 units: untranslated, Latin leaks, glossary use, placeholder/markup/gender integrity, inconsistent duplicates, softened profanity, length, condensation and shifted-row detection (not proofreading)",
+      "usage": "python work/tools/fp2_autocheck.py --out work/qa/fp2_autocheck.json",
+      "tested": "Run 2026-11-07 on units/Frostpunk2.jsonl (24,100 units); found the batch-074 one-row shift str_17577..str_17599",
+      "reusable": true
+    },
+    {
+      "name": "fp2_build_pak",
+      "path": "work/tools/fp2_build_pak.py",
+      "purpose": "Build zz_Taarib_Arabic_P.pak from units: rebuild Game.locres from work/extracted, repack with the fonts staging (V11, seed 0x0E83039D), verify only Game.locres changed",
+      "usage": "python work/tools/fp2_build_pak.py --out builds/<new folder>",
+      "tested": "Built r3 2026-11-07 (c87a1aba...), installed with fp2_install.py",
+      "reusable": false
+    },
+    {
+      "name": "northlight_font_variant",
+      "path": "work/tools/northlight_font_variant.py",
+      "purpose": "Second-font variant of a built Alan Wake (Northlight) Arabic package: scale only Arabic glyph metrics in every .binfnt and repack with --original so only font files change",
+      "usage": "python work/tools/northlight_font_variant.py --game alan-wake-remastered --package <x.rmdp> --scale 1.15 --out <dir>",
+      "tested": "AWR de+en and AW2012 de packages: re-extracted, only the font files differ",
+      "reusable": true
+    },
+    {
+      "name": "scale_arabic_glyphs",
+      "path": "work/tools/scale_arabic_glyphs.py",
+      "purpose": "Enlarge only the Arabic glyphs of a TrueType font (outlines, advances, Arabic GPOS anchors); Latin untouched; line metrics unchanged",
+      "usage": "python work/tools/scale_arabic_glyphs.py --scale 1.12 [--dir] <src> <dst>",
+      "tested": "Frostpunk 2 70 merged ufonts and Slay the Spire Noto Kufi: Latin advances identical, Arabic x1.12",
+      "reusable": true
+    },
+    {
+      "name": "sts_text",
+      "path": "work/tools/sts_text.py",
+      "purpose": "Slay the Spire Arabic text helper: visual (shaped+reversed) <-> logical Arabic with game tokens, colour codes at word front",
+      "usage": "python work/tools/sts_text.py --help",
+      "tested": "Round-trips 3,209 existing lines; used by the whole sts_* chain",
+      "reusable": true
+    },
+    {
+      "name": "sts_prepare",
+      "path": "work/tools/sts_prepare.py",
+      "purpose": "List Slay the Spire leaves needing translation/repair (untrans, mixed, glued, misplaced colour codes) and a terms reference",
+      "usage": "python work/tools/sts_prepare.py --help",
+      "tested": "Run 2026-11-13 on the 2026-11-01 jar: 1,150 to translate, 328 auto-repair",
+      "reusable": false
+    },
+    {
+      "name": "sts_check_tr",
+      "path": "work/tools/sts_check_tr.py",
+      "purpose": "Check a translated Slay the Spire shard against its input (tokens, colour codes, Latin leftovers)",
+      "usage": "python work/tools/sts_check_tr.py --help",
+      "tested": "Run on 4 translator shards 2026-11-13",
+      "reusable": false
+    },
+    {
+      "name": "sts_build",
+      "path": "work/tools/sts_build.py",
+      "purpose": "Build the Slay the Spire jar: apply translated shards, repair colour codes, one-word keyword names, approved samples; replace only localization/eng/*.json",
+      "usage": "python work/tools/sts_build.py --help",
+      "tested": "Built desktop-1.0.jar 2026-11-13, 1,531 leaves changed, units.jsonl written",
+      "reusable": false
+    },
+    {
+      "name": "sts_verify",
+      "path": "work/tools/sts_verify.py",
+      "purpose": "Verify a built Slay the Spire jar: untouched entries, JSON validity, leaf paths, token parity, Kreon glyph coverage",
+      "usage": "python work/tools/sts_verify.py --help",
+      "tested": "Result OK on the 2026-11-13 build",
+      "reusable": false
+    },
+    {
+      "name": "sts_tokscan",
+      "path": "work/tools/sts_tokscan.py",
+      "purpose": "List Slay the Spire leaves whose !x!/[x]/NL tokens differ from the English",
+      "usage": "python work/tools/sts_tokscan.py --help",
+      "tested": "Found 81 mismatches 2026-11-13, 0 after fixes",
+      "reusable": false
+    },
+    {
+      "name": "fp2_move_slot",
+      "path": "work/tools/fp2_move_slot.py",
+      "purpose": "Move the Frostpunk 2 Arabic pak from the en culture slot to another (de): renames Game.locres and intro srt, repacks, verifies nothing else changed",
+      "usage": "python work/tools/fp2_move_slot.py --help",
+      "tested": "Ran on shipped, font2 and font3 paks; installer selftest PASS",
+      "reusable": true
+    },
+    {
+      "name": "w3strings_dump",
+      "path": "work/tools/w3strings_dump.py",
+      "purpose": "Read Witcher 3 .w3strings (v162 and Next-Gen v164) and write aligned language pairs as JSONL for the learning corpus",
+      "usage": "python work/tools/w3strings_dump.py --src <content0> --langs en,ar,pl,ru --out pairs.jsonl",
+      "tested": "96,978 en/ar/pl/ru strings from Witcher 3 Next-Gen content0",
+      "reusable": true
+    },
+    {
+      "name": "er_msg_dump",
+      "path": "work/tools/er_msg_dump.py",
+      "purpose": "Dump FromSoftware *.msgbnd.dcx (DCX KRAK via game oo2core, BND4, FMG v2) to JSONL paired with English FMG XML dumps",
+      "usage": "python work/tools/er_msg_dump.py --msg <dir> --oodle <oo2core_6_win64.dll> --en-xml <dump.zip> --out pairs.jsonl",
+      "tested": "130,902 strings from the etrdream Elden Ring patch, 126,370 paired with Carian/Impaler English",
+      "reusable": true
+    },
+    {
+      "name": "celeste_pairs",
+      "path": "work/tools/celeste_pairs.py",
+      "purpose": "Pair Celeste dialog files; converts visual-order presentation-form Arabic back to logical text and keeps speaker tags",
+      "usage": "python work/tools/celeste_pairs.py --en English.txt --ar Arabic.txt --visual --out pairs.jsonl",
+      "tested": "545 keys, etrdream Celeste Arabic_1.1v",
+      "reusable": true
+    },
+    {
+      "name": "corpus_profile",
+      "path": "work/tools/corpus_profile.py",
+      "purpose": "Profile an en->ar game corpus: style metrics, UI vs dialogue length ratio, digits, punctuation, calques, short-term consistency, tag preservation, swear renderings",
+      "usage": "python work/tools/corpus_profile.py --pairs pairs.jsonl --name <label> --out profile.json",
+      "tested": "Witcher 3, Elden Ring etrdream, Celeste etrdream corpora",
+      "reusable": true
+    },
+    {
+      "name": "json_align",
+      "path": "work/tools/json_align.py",
+      "purpose": "Align English and Arabic JSON documents of the same data by key path into JSONL pairs (Riot Data Dragon, valorant-api, fortnite-api, Minecraft lang)",
+      "usage": "python work/tools/json_align.py --en en.json --ar ar.json --source <label> --out pairs.jsonl [--append]",
+      "tested": "LoL 144k, Valorant 12k, Fortnite 128k, Minecraft 8k pairs",
+      "reusable": true
+    },
+    {
+      "name": "northlight_pairs",
+      "path": "work/tools/northlight_pairs.py",
+      "purpose": "Pair English and Arabic Remedy Northlight string_table.bin files (Control, Alan Wake) into a learning corpus with speaker taken from the key; converts visual-order Arabic back to logical",
+      "usage": "python work/tools/northlight_pairs.py --en EN/string_table.bin --ar AR/string_table.bin --out pairs.jsonl",
+      "tested": "13,558 Control en/ar pairs, 118 speakers",
+      "reusable": true
+    }
+  ]
+}

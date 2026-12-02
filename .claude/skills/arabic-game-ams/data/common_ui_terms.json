@@ -1,0 +1,202 @@
+{
+ "_about": "Shared UI terms. Source: consensus of 7 learned corpora (<corpus folder>/profiles/ui_consensus.json), overridden by the user's constitution (glossary.yaml common_game_terms) where they differ. Project glossary.yaml always wins over this file.",
+ "terms": {
+  "Options": "الإعدادات",
+  "Settings": "الإعدادات",
+  "Controls": "التحكم",
+  "Audio": "الصوت",
+  "Graphics": "الرسوميات",
+  "Language": "اللغة",
+  "Subtitles": "الترجمة النصية",
+  "Brightness": "السطوع",
+  "Music": "الموسيقى",
+  "Sound Effects": "المؤثرات الصوتية",
+  "Volume": "مستوى الصوت",
+  "New Game": "لعبة جديدة",
+  "Continue": "متابعة",
+  "Load Game": "تحميل لعبة",
+  "Save Game": "حفظ اللعبة",
+  "Save": "حفظ",
+  "Load": "تحميل",
+  "Resume": "استئناف",
+  "Restart": "إعادة التشغيل",
+  "Retry": "إعادة المحاولة",
+  "Quit": "خروج",
+  "Exit": "خروج",
+  "Main Menu": "القائمة الرئيسية",
+  "Credits": "فريق العمل",
+  "Pause": "إيقاف مؤقت",
+  "Back (menu)": "رجوع",
+  "Cancel": "إلغاء",
+  "Confirm": "تأكيد",
+  "Accept": "قبول",
+  "Decline": "رفض",
+  "Yes": "نعم",
+  "No": "لا",
+  "Easy": "سهل",
+  "Normal (difficulty)": "متوسط",
+  "Hard": "صعب",
+  "Very Hard": "صعب جداً",
+  "Nightmare": "كابوس",
+  "Difficulty": "الصعوبة",
+  "Victory": "انتصار",
+  "Defeat": "هزيمة",
+  "Game Over": "انتهت اللعبة",
+  "Achievements": "الإنجازات",
+  "Checkpoint": "نقطة حفظ",
+  "Loading...": "جارٍ التحميل...",
+  "Inventory": "المخزون",
+  "Quest": "مهمة",
+  "Quests": "المهام",
+  "Map": "الخريطة",
+  "Shop": "المتجر",
+  "Equip": "تجهيز",
+  "Unequip": "إزالة التجهيز",
+  "Items": "العناصر",
+  "Weapon": "سلاح",
+  "Weapons": "الأسلحة",
+  "Upgrade": "ترقية",
+  "Craft": "صناعة",
+  "Unlock": "فتح",
+  "Locked": "مقفل",
+  "Reward": "مكافأة",
+  "Rewards": "المكافآت",
+  "Level": "المستوى",
+  "Experience": "الخبرة",
+  "Health": "الصحة",
+  "Stamina": "التحمل",
+  "Mana": "المانا",
+  "Damage": "الضرر",
+  "Armor": "الدروع",
+  "Attack": "هجوم",
+  "Defense": "دفاع",
+  "Strength": "القوة",
+  "Speed": "السرعة",
+  "Ability": "قدرة",
+  "Abilities": "القدرات",
+  "Skill": "مهارة",
+  "Skills": "المهارات",
+  "Cooldown": "فترة التبريد",
+  "Critical Strike": "ضربة حرجة",
+  "Healing": "العلاج",
+  "Magic": "سحر",
+  "Potion": "جرعة",
+  "Key": "مفتاح",
+  "Boss": "زعيم",
+  "Enemy": "عدو",
+  "Ally": "حليف",
+  "Ready": "جاهز",
+  "Common": "شائع",
+  "Uncommon": "غير شائع",
+  "Rare": "نادر",
+  "Epic": "ملحمي",
+  "Legendary": "أسطوري"
+ },
+ "ambiguous": {
+  "Back": {
+   "menu button": "رجوع",
+   "body / armor slot": "ظهر",
+   "direction": "خلف"
+  },
+  "Chest": {
+   "container": "صندوق",
+   "armor slot / body": "صدر"
+  },
+  "Gold": {
+   "currency": "ذهب",
+   "rank / colour / skin variant": "ذهبي"
+  },
+  "Locked": {
+   "not yet available": "مقفل",
+   "LoL champion select (lock in)": "مثبّت"
+  },
+  "Fire": {
+   "element / damage": "نار",
+   "action (shoot)": "أطلق",
+   "dismiss": "اطرد"
+  },
+  "Light": {
+   "illumination": "ضوء",
+   "weight class": "خفيف",
+   "ignite (verb)": "أشعل"
+  },
+  "Charge": {
+   "attack": "اندفاع / هجوم",
+   "energy": "شحنة",
+   "price": "رسوم",
+   "accusation": "تهمة"
+  },
+  "Shield": {
+   "item": "درع / ترس",
+   "absorb effect": "درع واقٍ"
+  },
+  "Ring": {
+   "jewelry": "خاتم",
+   "arena": "حلبة",
+   "sound": "رنين"
+  },
+  "Bow": {
+   "weapon": "قوس",
+   "gesture": "انحناءة"
+  },
+  "Match": {
+   "game round": "مباراة",
+   "fire stick": "عود ثقاب",
+   "equal": "يطابق"
+  },
+  "Spring": {
+   "season": "الربيع",
+   "water source": "نبع",
+   "coil": "نابض"
+  },
+  "Normal": {
+   "difficulty": "متوسط",
+   "damage/type": "عادي"
+  },
+  "Common": {
+   "rarity": "شائع",
+   "social class": "من العامة"
+  },
+  "Bastard": {
+   "insult": "وغد / ابن الحرام",
+   "weapon class (bastard sword)": "سيف بيد ونصف"
+  },
+  "Pause": {
+   "menu": "إيقاف مؤقت",
+   "dialogue beat": "توقف"
+  },
+  "Credits": {
+   "menu (people)": "فريق العمل",
+   "currency": "رصيد"
+  }
+ },
+ "profanity": {
+  "_about": "How official/human game localizations render swears (Witcher 3 official, Elden Ring by الحلم المتجدد), aligned with CONSTITUTION_7M item 2. Softened renderings seen in the corpora (المرأة سيئة السمعة، أزمة قلبية، الأحمق for prick/cunt) are NOT used. Project glossary profanity_equivalents wins.",
+  "Fuck you": "تبًا لك / اللعنة عليك",
+  "Fuck off": "اغرب عن وجهي",
+  "Piss off": "اغرب عن وجهي",
+  "Damn it": "اللعنة",
+  "Goddamn it": "اللعنة",
+  "Dammit": "اللعنة",
+  "Son of a bitch": "ابن العاهرة",
+  "Son of a whore": "ابن العاهرة",
+  "Bastard": "وغد / ابن الحرام",
+  "Bastards": "الأوغاد / أولاد الحرام",
+  "Whoreson": "وغد / ابن العاهرة",
+  "Bitch": "العاهرة / الحقيرة",
+  "Whore": "عاهرة",
+  "Prick": "الحقير / الوغد",
+  "Piece of shit": "حثالة",
+  "Bullshit": "هراء",
+  "This shit": "هذا الهراء",
+  "Bloody hell": "بحق الجحيم / اللعنة",
+  "What the hell": "ما هذا بحق الجحيم",
+  "What the fuck": "ما هذا بحق الجحيم / ما هذا بحق اللعنة",
+  "To hell with": "إلى الجحيم",
+  "Go to hell": "اذهب إلى الجحيم",
+  "Kiss my arse": "اذهب إلى الجحيم",
+  "Motherfucker": "ابن العاهرة / ابن الحرام",
+  "Fuck": "اللعنة / تبًا",
+  "Shit": "تبًا / اللعنة / هراء"
+ }
+}

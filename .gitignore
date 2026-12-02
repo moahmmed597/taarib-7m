@@ -1,0 +1,58 @@
+.tools/
+**/__pycache__/
+*.pyc
+units/*
+!units/README.md
+state/*
+!state/README.md
+reports/PROGRESS.md
+reports/progress.html
+backups/*
+!backups/README.md
+builds/
+releases/
+.install-state/
+fonts/selected/*
+!fonts/selected/README.md
+fonts/licenses/*
+!fonts/licenses/README.md
+# Generated on demand; never commit (stale snapshots mislead agents)
+reports/*.json
+work/updates/
+work/batches/
+work/probe/
+# Each game's lessons and its handoff package; the template ships neither
+work/experiences.jsonl
+work/experiences-inbox/
+experiences-*.zip
+# The game's own text and art, shown before and after; never committed or released
+texts.html
+images.html
+work/images/
+work/proofreading/
+# Build outputs: installer packages, font variants, test builds
+build/
+build_test/
+# Game-derived data (the game's own files, text, art, screenshots); never committed
+work/extracted/
+work/pak_staging/
+work/dds_out/
+work/localized_textures_png/
+work/original_font_check/
+work/smoke_font_check/
+work/smoke_locres_check/
+work/awr_manuscript_screenshots/
+work/qa/
+work/*.dds
+work/*_view.png
+work/dc*.png
+work/font_preview_*.png
+work/profanity_fix*
+work/batch*_fix*.json
+work/dreadnought_update.json
+work/image_translation_review.json
+work/pc_tutorial_assets.json
+reports/qa/
+archive/*/units/
+archive/*/work/
+archive/*/state/

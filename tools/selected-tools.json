@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "selections": [
+    {
+      "id": "inno-setup",
+      "version_or_commit": "6.7.4",
+      "source_url": "https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe",
+      "license": "Inno Setup License",
+      "sha256": "a549929319f9120716677c685535ca4671e4b937b5fdc87e2585f32d8eb30e8c",
+      "decision_note": "Installer builder for 7M packages; hash equals the GitHub release digest; Authenticode valid (Pyrsys B.V.); installed portable (/PORTABLE=1) under .tools/innosetup-6.7.4"
+    },
+    {
+      "id": "repak",
+      "version_or_commit": "0.2.3",
+      "source_url": "https://github.com/trumank/repak/releases/download/v0.2.3/repak_windows_x86_64.zip",
+      "license": "MIT OR Apache-2.0",
+      "sha256": "6720d60298a0cba54b1f6db2be1f8ff6dc9ce779ecda2c67cf8cebbd201b73fa",
+      "decision_note": "Unreal Engine pak extractor and packer; binary hash verified from GitHub release zip; installed under .tools/repak-0.2.3/repak.exe"
+    }
+  ]
+}

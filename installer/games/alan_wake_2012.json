@@ -1,0 +1,66 @@
+{
+  "game_name": "Alan Wake 2012",
+  "title": "تعريب Alan Wake (2012) — تعريبات 7M",
+  "slug": "alan_wake_2012",
+  "version": "2026.11.13b",
+  "marker": "AlanWake.exe",
+  "steam_folder": "Alan Wake",
+  "steam_appid": 108710,
+  "epic_folder": "",
+  "fallback_dir": "D:\\SteamLibrary\\steamapps\\common\\Alan Wake",
+  "output_dir": "C:\\Users\\<you>\\OneDrive\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Alan Wake 2012",
+  "mirror_dir": "C:\\Users\\<you>\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Alan Wake 2012",
+  "output_name": "تعريب_Alan Wake 2012_7M",
+  "notes": [
+    "شغّل اللعبة من Steam، وستعمل بالعربية مباشرة.",
+    "تضبط الأداة ملف CommandLine.txt على اللغة الألمانية التي تحمل التعريب.",
+    "الخطوط الثلاثة نفس الخط بأحجام مختلفة: الأول أكبر من الأصل بنحو 15%، والثاني أكبر بنحو 30%، والثالث بالحجم الأصلي. اختر ما يناسب شاشتك، ويظهر مثاله أعلى يسار النافذة."
+  ],
+  "payload": [
+    {
+      "zip": "C:\\Users\\<you>\\Documents\\تعريبات_7M_الإصدارات_السابقة\\Alan Wake 2012\\تعريب_Alan_Wake_1_الأصلي_2012_7M_2026-11-01.zip",
+      "only": [
+        "CommandLine.txt"
+      ]
+    },
+    {
+      "dir": "../../build/font_variants/aw2012/new_shipped",
+      "to": "localization/de",
+      "exclude": [
+        "string_table.bin"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "payload": [
+        {
+          "dir": "../../build/font_variants/aw2012/font2",
+          "to": "localization/de",
+          "exclude": [
+            "variant_report.json"
+          ]
+        }
+      ],
+      "scale": 1.15
+    },
+    {
+      "payload": [
+        {
+          "dir": "../../build/font_variants/aw2012/font4",
+          "to": "localization/de",
+          "exclude": [
+            "variant_report.json"
+          ]
+        }
+      ],
+      "scale": 1.3
+    },
+    {
+      "payload": [],
+      "scale": 1.0
+    }
+  ],
+  "sample_font": "D:\\AlanWake_Workspace\\tools\\IBMPlexSansArabic-Regular.ttf",
+  "sample_text": "آلان، علينا أن نصل إلى المنارة قبل حلول الظلام."
+}

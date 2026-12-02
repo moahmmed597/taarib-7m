@@ -1,0 +1,77 @@
+{
+  "game_name": "Slay the Spire",
+  "title": "تعريب Slay the Spire — تعريبات 7M",
+  "slug": "slay_the_spire",
+  "version": "2026.11.13f",
+  "marker": "desktop-1.0.jar",
+  "steam_folder": "SlayTheSpire",
+  "steam_appid": 646570,
+  "epic_folder": "",
+  "fallback_dir": "D:\\SteamLibrary\\steamapps\\common\\SlayTheSpire",
+  "icon": "D:\\SteamLibrary\\steamapps\\common\\SlayTheSpire\\SlayTheSpire.exe",
+  "output_dir": "C:\\Users\\<you>\\OneDrive\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Slay the Spire",
+  "mirror_dir": "C:\\Users\\<you>\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Slay the Spire",
+  "output_name": "تعريب_Slay the Spire_7M",
+  "notes": [
+    "شغّل اللعبة من Steam وستعمل بالعربية مباشرة (على لغة English الافتراضية) بخط Noto Kufi.",
+    "أربعة خيارات للخط: الأول والثاني نفس الخط الأساسي (Noto Kufi) بحجمين، والثالث IBM Plex Sans Arabic والرابع Noto Naskh Arabic بشكلين مختلفين. مثال الخط يظهر أعلى يسار النافذة. كلها بخطوط OFL.",
+    "إن كنت ثبّتّ تعريباً أقدم لهذه اللعبة، فاستعد الملفات الأصلية أولاً من Steam: خصائص اللعبة ← الملفات المثبتة ← التحقق من سلامة الملفات، ثم شغّل الأداة."
+  ],
+  "payload": [
+    {
+      "file": "../../build/font_variants/sts/shipped/desktop-1.0.jar",
+      "to": "desktop-1.0.jar"
+    }
+  ],
+  "variants": [
+    {
+      "payload": [
+        {
+          "entries": "../../build/font_variants/sts/font2",
+          "container": "desktop-1.0.jar"
+        }
+      ],
+      "scale": 1.12
+    },
+    {
+      "payload": [
+        {
+          "entries": "../../build/font_variants/sts/font4",
+          "container": "desktop-1.0.jar"
+        }
+      ],
+      "scale": 1.2
+    },
+    {
+      "payload": [
+        {
+          "entries": "../../build/font_variants/sts/plex",
+          "container": "desktop-1.0.jar"
+        }
+      ],
+      "scale": 1.2,
+      "label": "IBM Plex Sans Arabic",
+      "caption": "خط مختلف الشكل",
+      "sample_font": "../../build/font_variants/sts/plex_raw/font/Kreon-Regular.ttf"
+    },
+    {
+      "payload": [
+        {
+          "entries": "../../build/font_variants/sts/naskh",
+          "container": "desktop-1.0.jar"
+        }
+      ],
+      "scale": 1.29,
+      "label": "Noto Naskh Arabic",
+      "caption": "خط مختلف الشكل",
+      "sample_font": "../../build/font_variants/sts/naskh_raw/font/Kreon-Regular.ttf"
+    }
+  ],
+  "sample_font": "../../build/font_variants/sts/font1/font/Kreon-Regular.ttf",
+  "sample_text": "اختر بطاقتك بحكمة قبل المعركة.",
+  "originals": {
+    "desktop-1.0.jar": [
+      "cfad868ac8d65a88e71a0bf096fb09f78811e553effe0787c5309a655e081673"
+    ]
+  }
+}

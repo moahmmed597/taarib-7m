@@ -1,0 +1,61 @@
+{
+  "game_name": "Alan Wake Remastered",
+  "title": "تعريب Alan Wake Remastered — تعريبات 7M",
+  "slug": "alan_wake_remastered",
+  "version": "2026.11.13c",
+  "marker": "Game_f_x64_EOS.exe",
+  "epic_folder": "AlanWakeRemastered",
+  "steam_folder": "",
+  "fallback_dir": "C:\\Program Files\\Epic Games\\AlanWakeRemastered",
+  "steam_appid": 108710,
+  "output_dir": "C:\\Users\\<you>\\OneDrive\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Alan Wake Remastered",
+  "mirror_dir": "C:\\Users\\<you>\\Desktop\\تعريبات 7M\\الألعاب_المعربة\\Alan Wake Remastered",
+  "output_name": "تعريب_Alan Wake Remastered_7M",
+  "notes": [
+    "التعريب العربي موضوع في خانتي الإنجليزية (English) والألمانية (Deutsch) معاً، فيظهر على لغة اللعبة الافتراضية أو إن اخترت Deutsch.",
+    "يظهر التعريب العربي مع الصوت الإنجليزي الأصلي.",
+    "الخطوط الثلاثة نفس الخط بأحجام مختلفة: الأول أكبر من الأصل بنحو 15%، والثاني أكبر بنحو 30%، والثالث بالحجم الأصلي. اختر ما يناسب شاشتك، ويظهر مثاله أعلى يسار النافذة."
+  ],
+  "originals": "../../backups/AlanWakeRemastered_ingame_backups_folder/originals/manifest.json",
+  "variants": [
+    {
+      "payload": [
+        {
+          "dir": "../../build/font_variants/awr/font2",
+          "to": "data",
+          "exclude": [
+            "variant_report.json"
+          ]
+        }
+      ],
+      "scale": 1.15
+    },
+    {
+      "payload": [
+        {
+          "dir": "../../build/font_variants/awr/font4",
+          "to": "data",
+          "exclude": [
+            "variant_report.json"
+          ]
+        }
+      ],
+      "scale": 1.3
+    },
+    {
+      "payload": [
+        {
+          "dir": "../../build/font_variants/awr/new_shipped",
+          "to": "data",
+          "exclude": [
+            "string_table.bin",
+            "rebuild_report.json"
+          ]
+        }
+      ],
+      "scale": 1.0
+    }
+  ],
+  "sample_font": "D:\\AlanWake_Workspace\\tools\\IBMPlexSansArabic-Regular.ttf",
+  "sample_text": "آلان، علينا أن نصل إلى المنارة قبل حلول الظلام."
+}
